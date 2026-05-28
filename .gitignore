@@ -1,0 +1,19 @@
+# virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Spark output
+data/processed/
+
+# IDE files
+.idea/
+
+# logs
+*.log
+
+# credentials (VERY IMPORTANT)
+keys/
+*.json
