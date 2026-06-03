@@ -19,3 +19,5 @@ print(df.head(3))
 # Save processed data
 
 df.to_parquet(r"C:\Users\gopal\python_projects\Newyork_city_taxi_datapipeline\data\processed\cleaned_taxi_data")
+
+df["trip_duration_minutes"] =(df["tpep_dropoff_datetime"]-df["tpep_pickup_datetime"]).dt.total_seconds()/60
